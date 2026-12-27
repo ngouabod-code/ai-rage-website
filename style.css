@@ -1,0 +1,239 @@
+/* =================================
+   AI RAGE - OFFICIAL WEBSITE
+   Main stylesheet
+================================= */
+
+/* 1. Global settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #080b12;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* 2. Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 22px 8%;
+
+    background-color: #0d111c;
+    border-bottom: 1px solid #252c3a;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #facc15;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #facc15;
+}
+
+/* 3. General sections */
+
+section {
+    padding: 100px 10%;
+}
+
+section h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+    color: #facc15;
+}
+
+section p {
+    max-width: 800px;
+    color: #c4cad5;
+    margin-bottom: 18px;
+}
+
+/* 4. Home section */
+
+#home {
+    min-height: 85vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            #202b40 0%,
+            #080b12 65%
+        );
+}
+
+#home h1 {
+    font-size: clamp(55px, 10vw, 100px);
+    color: #facc15;
+    letter-spacing: 6px;
+    margin: 15px 0;
+}
+
+#home h2 {
+    color: #ffffff;
+    font-size: clamp(22px, 4vw, 34px);
+    max-width: 850px;
+}
+
+#home p {
+    font-size: 17px;
+}
+
+#home a {
+    display: inline-block;
+    margin-top: 25px;
+
+    padding: 14px 30px;
+
+    background-color: #facc15;
+    color: #080b12;
+
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+#home a:hover {
+    background-color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* 5. About section */
+
+#about {
+    background-color: #0d111c;
+}
+
+/* 6. Projects section */
+
+#products article {
+    max-width: 750px;
+
+    padding: 30px;
+
+    background-color: #111827;
+    border: 1px solid #30394b;
+    border-radius: 10px;
+}
+
+#products article h3 {
+    color: #facc15;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.status {
+    display: inline-block;
+
+    padding: 6px 13px;
+
+    background-color: #183c2c;
+    color: #75e6a6 !important;
+
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* 7. Founder section */
+
+#founder {
+    background-color: #0d111c;
+}
+
+#founder h3 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* 8. Footer */
+
+footer {
+    padding: 35px 10%;
+
+    text-align: center;
+
+    background-color: #05070c;
+    border-top: 1px solid #252c3a;
+}
+
+footer p {
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+/* 9. Responsive design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    section {
+        padding: 70px 7%;
+    }
+
+    #home {
+        min-height: 75vh;
+    }
+
+    #home h1 {
+        letter-spacing: 3px;
+    }
+
+}
