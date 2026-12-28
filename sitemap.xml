@@ -2,8 +2,14 @@
 
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+    <!-- French version -->
     <url>
         <loc>https://ngouabod-code.github.io/ai-rage-website/</loc>
+    </url>
+
+    <!-- English version -->
+    <url>
+        <loc>https://ngouabod-code.github.io/ai-rage-website/en/</loc>
     </url>
 
 </urlset>
